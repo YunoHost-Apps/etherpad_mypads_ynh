@@ -14,8 +14,8 @@ mypads_version=2.0.1
 pnpm_version=11.0.6
 
 # Plugin versions -> https://static.etherpad.org/index.html
-ep_align_version=11.0.58
-ep_author_hover_version=11.0.34
+ep_align_version=11.0.66
+ep_author_hover_version=11.0.46
 ep_delete_empty_pads_version=0.0.11
-ep_headings2_version=0.2.134
-ep_font_size_version=0.4.113
+ep_headings2_version=0.2.143
+ep_font_size_version=0.4.121
