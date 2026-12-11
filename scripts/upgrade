@@ -118,7 +118,7 @@ ynh_script_progression "Starting systemd service..."
 
 # Wait for Etherpad to be fully up: it creates the ueberDB `store` table during
 # startup, and the MyPads language query below reads it.
-ynh_systemctl --service="$app" --action=restart --log_path=systemd --wait_until="Etherpad is running" --timeout=120
+ynh_systemctl --service="$app" --action=restart
 
 if [ $mypads -eq 1 ]
 then
@@ -127,7 +127,7 @@ then
     ynh_replace --match="__LANGUAGE__" --replace="$language" --file="../conf/lang_mypads.sql"
     ynh_mysql_db_shell < "../conf/lang_mypads.sql"
 
-    ynh_systemctl --service="$app" --action=restart --log_path=systemd --wait_until="Etherpad is running" --timeout=120
+    ynh_systemctl --service="$app" --action=restart
 fi
 
 #=================================================
