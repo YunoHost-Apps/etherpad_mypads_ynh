@@ -11,11 +11,11 @@ mypads_version=2.0.1
 # pnpm version -> must track the "packageManager" field of Etherpad's own
 # package.json, so corepack installs what upstream tested against rather than
 # whatever "pnpm@latest" happens to be that day.
-pnpm_version=11.0.6
+pnpm_version=12.4.2
 
 # Plugin versions -> https://static.etherpad.org/index.html
-ep_align_version=11.0.66
-ep_author_hover_version=11.0.46
+ep_align_version=11.0.71
+ep_author_hover_version=11.0.50
 ep_delete_empty_pads_version=0.0.11
-ep_headings2_version=0.2.143
-ep_font_size_version=0.4.121
+ep_headings2_version=0.2.148
+ep_font_size_version=0.4.125
