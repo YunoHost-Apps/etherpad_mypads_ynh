@@ -6,10 +6,10 @@ After=syslog.target network.target
 Type=simple
 User=__APP__
 Group=__APP__
-WorkingDirectory=__INSTALL_DIR__/
+WorkingDirectory=__INSTALL_DIR__/src
 Environment="NODE_ENV=production"
 Environment="PATH=__PATH_WITH_NODEJS__"
-ExecStart=__NODEJS_DIR__/pnpm run prod
+ExecStart=__NODEJS_DIR__/node --require tsx/cjs node/server.ts
 Restart=always
 
 # Sandboxing options to harden security
